@@ -1,3 +1,4 @@
+h1 { font-size: 1.7em; }
 /* Grille a 2 lignes : ligne 1 = le tablist (place tout seul en 1/1),
    ligne 2 = le verset ouvert. Seul le panneau visible occupe cette ligne :
    la hauteur du <li> suit donc le verset affiche, sans espace reserve pour
